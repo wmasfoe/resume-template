@@ -1,0 +1,204 @@
+{
+  "$schema": "./resume.schema.json",
+  "basics": {
+    "name": "张三",
+    "picture": "https://example.com/avatar.png",
+    "label": "前端开发工程师",
+    "status": "开放机会, 2周内到岗",
+    "phone": "13800000000",
+    "workingYears": "五年工作经验",
+    "summary": "五年前端开发经验，专注于中后台系统、数据可视化与前端工程化。熟悉 React、Vue 与 TypeScript，具备从需求拆解、架构设计到上线交付的完整项目经验。",
+    "website": "https://example.com",
+    "address": "中国·上海",
+    "username": "zhangsan",
+    "email": "hello@example.com",
+    "profiles": {
+      "gitHub": {
+        "network": "GitHub",
+        "username": "example-user",
+        "url": "https://github.com/example-user"
+      },
+      "portfolio": {
+        "network": "Portfolio",
+        "username": "example.com",
+        "url": "https://example.com"
+      }
+    }
+  },
+  "skillList": [
+    "前端框架: 熟练掌握 React、Vue、Next.js、Nuxt 等主流框架，能够根据业务特点选择合适的技术方案；",
+    "工程化: 熟悉 TypeScript、Vite、Webpack、Monorepo、CI/CD 等工程化体系，关注构建效率与代码质量；",
+    "数据可视化: 熟悉 ECharts、G2、D3 等可视化工具，具备仪表盘、报表与业务图表开发经验；",
+    "性能优化: 能够通过代码分割、缓存策略、首屏优化、资源治理等方式提升页面体验；",
+    "服务端协作: 具备 Node.js 开发经验，熟悉 RESTful API、GraphQL 与常见鉴权流程；",
+    "AI 工具: 能够使用大模型辅助研发、文档沉淀与知识库问答，提升团队交付效率。"
+  ],
+  "work": [
+    {
+      "company": "示例科技有限公司",
+      "mode": "all",
+      "position": "高级前端开发工程师",
+      "website": "https://example.com",
+      "location": "上海",
+      "summary": "企业级 SaaS 平台",
+      "isCurrentRole": true,
+      "startDate": "2023-05",
+      "highlights": [
+        "负责企业级运营平台的前端架构设计与核心模块开发，推动多团队协作效率提升；",
+        "主导组件库与业务中台能力建设，沉淀可复用表单、表格、权限与图表模块；",
+        "推进性能优化专项，通过路由级代码分割、资源缓存和渲染优化降低首屏耗时；",
+        "参与研发流程标准化，完善 lint、测试、发布与监控链路。"
+      ]
+    },
+    {
+      "company": "样例互联网公司",
+      "mode": "all",
+      "position": "前端开发工程师",
+      "website": "https://example.org",
+      "location": "杭州",
+      "summary": "数据产品团队",
+      "isCurrentRole": false,
+      "startDate": "2020-07",
+      "endDate": "2023-04",
+      "highlights": [
+        "参与数据分析平台从 0 到 1 建设，负责报表配置、图表渲染与权限管理模块；",
+        "封装通用数据请求、筛选器与可视化组件，降低相似页面的重复开发成本；",
+        "与后端、产品和设计协作，建立需求评审、接口联调与验收标准。"
+      ]
+    },
+    {
+      "company": "某软件工作室",
+      "mode": "pdf",
+      "position": "初级前端开发工程师",
+      "website": "https://example.net",
+      "location": "南京",
+      "summary": "外包与定制化项目",
+      "isCurrentRole": false,
+      "startDate": "2019-07",
+      "endDate": "2020-06",
+      "highlights": [
+        "负责官网、管理后台与移动端 H5 页面开发，积累组件化和响应式布局经验；",
+        "参与接口联调、上线发布与问题排查，熟悉完整交付流程。"
+      ]
+    }
+  ],
+  "workProject": [
+    {
+      "projectName": "运营管理平台 - 示例科技",
+      "mode": "all",
+      "role": "前端负责人",
+      "workSkill": ["React", "TypeScript", "Vite", "Zustand", "ECharts"],
+      "desc": [
+        {
+          "type": "项目背景",
+          "content": [
+            "为运营、销售与客户成功团队提供统一的线索管理、任务分配、数据看板与操作审计能力。"
+          ]
+        },
+        {
+          "type": "主要职责",
+          "content": [
+            "架构设计: 设计模块拆分、路由权限、状态管理与接口请求规范，降低多人协作成本；",
+            "组件沉淀: 封装通用表单、可配置表格、批量操作与图表卡片，提升业务页面开发效率；",
+            "性能优化: 通过动态导入、缓存策略与列表虚拟滚动优化大数据量场景体验；",
+            "质量保障: 补充关键交互测试与异常监控，减少上线后回归问题。"
+          ]
+        },
+        {
+          "type": "产出成果",
+          "content": [
+            "核心页面加载时间降低约 30%，高频功能的开发周期从天级缩短到小时级；",
+            "统一权限与审计链路，提升平台安全性和可维护性。"
+          ]
+        }
+      ]
+    },
+    {
+      "projectName": "数据可视化看板 - 样例互联网",
+      "mode": "all",
+      "role": "核心开发",
+      "workSkill": ["Vue", "TypeScript", "ECharts", "Pinia", "GraphQL"],
+      "desc": [
+        {
+          "type": "主要职责",
+          "content": [
+            "搭建可配置看板系统，支持图表拖拽、筛选联动、指标配置和多端展示；",
+            "抽象图表数据模型，将维度、指标、筛选器与图表配置统一管理；",
+            "与后端协作设计 GraphQL 查询结构，减少冗余请求和接口维护成本。"
+          ]
+        },
+        {
+          "type": "产出成果",
+          "content": [
+            "支持多个业务团队快速搭建数据看板，减少重复报表开发；",
+            "通过统一图表配置和主题系统，提升页面一致性与可维护性。"
+          ]
+        }
+      ]
+    },
+    {
+      "projectName": "组件库与前端工程化 - 示例科技",
+      "mode": "online",
+      "role": "项目负责人",
+      "workSkill": ["React", "Storybook", "Rollup", "pnpm", "ESLint"],
+      "desc": [
+        {
+          "type": "主要职责",
+          "content": [
+            "建设内部组件库、主题变量、文档站与使用规范，覆盖表单、弹窗、表格、上传等高频场景；",
+            "完善 Monorepo 包管理、版本发布、自动化测试和示例预览流程；",
+            "梳理设计稿到代码的交付标准，减少视觉还原与交互细节偏差。"
+          ]
+        },
+        {
+          "type": "产出成果",
+          "content": [
+            "提高跨项目复用率，降低新业务线搭建成本；",
+            "通过文档和示例降低新成员上手成本。"
+          ]
+        }
+      ]
+    }
+  ],
+  "openSourceProject": [
+    {
+      "name": "example-user/resume-template",
+      "displayName": "Resume Template",
+      "summary": "一个基于 JSON、Next.js 与 TypeScript 的在线简历模板，支持网页展示、AI 问答入口和 PDF 生成。",
+      "website": "https://example.com",
+      "githubUrl": "https://github.com/example-user/resume-template",
+      "primaryLanguage": "Next.js"
+    },
+    {
+      "name": "example-user/ui-starter",
+      "displayName": "UI Starter",
+      "summary": "示例开源项目条目。Fork 后可以替换为自己的组件库、工具库或文章项目。",
+      "website": "https://example.com/ui-starter",
+      "githubUrl": "https://github.com/example-user/ui-starter",
+      "primaryLanguage": "TypeScript"
+    }
+  ],
+  "miscProject": [
+    {
+      "projectName": "自动化简历生成脚本",
+      "summary": "使用 Puppeteer 生成 PDF，并保留网页与 PDF 两种展示模式。",
+      "workSkill": ["Node.js", "Puppeteer", "Next.js"],
+      "url": "https://github.com/example-user/resume-template"
+    }
+  ],
+  "education": [
+    {
+      "studyType": "本科·软件工程",
+      "area": "中国·杭州",
+      "institution": "示例大学",
+      "startDate": "2015-09",
+      "endDate": "2019-06"
+    }
+  ],
+  "publications": [],
+  "volunteer": [],
+  "awards": [],
+  "languages": [],
+  "interests": [],
+  "references": []
+}

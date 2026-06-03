@@ -1,0 +1,28 @@
+'use client'
+import type { FC } from 'react'
+import React from 'react'
+
+type IAppUnavailableProps = {
+  isUnknownReason: boolean
+  errMessage?: string
+}
+
+const AppUnavailable: FC<IAppUnavailableProps> = ({
+  isUnknownReason,
+  errMessage,
+}) => {
+  let message = errMessage
+  if (!errMessage)
+    message = (isUnknownReason ? '应用不可用' : '应用不可用') as string
+
+  return (
+    <div className='flex items-center justify-center w-screen h-screen'>
+      <h1 className='mr-5 h-[50px] leading-[50px] pr-5 text-[24px] font-medium'
+        style={{
+          borderRight: '1px solid rgba(0,0,0,.3)',
+        }}>{(errMessage || isUnknownReason) ? 500 : 404}</h1>
+      <div className='text-sm'>{message}</div>
+    </div>
+  )
+}
+export default React.memo(AppUnavailable)
